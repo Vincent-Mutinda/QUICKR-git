@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="QUICKR Errands — your errands, sorted. Grocery shopping, pickups, deliveries and everyday assistance in Kisaju, Kitengela and nearby areas.">
+  <meta name="theme-color" content="#087f76">
+  <title>QUICKR — Your Errands. Sorted.</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="QUICKR home"><span class="brand-mark">Q</span><span>QUICKR</span></a>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#home" data-page-link="home">Home</a>
+      <a href="#request" data-page-link="request">Request an Errand</a>
+      <a href="#how-it-works" data-page-link="how-it-works">How It Works</a>
+      <a href="#contact" data-page-link="contact">Contact</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" type="button" aria-label="Switch colour theme"><span id="themeIcon">☾</span><span id="themeText">Dark mode</span></button>
+    <button class="mobile-menu-button" id="mobileMenuButton" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <!-- HOME PAGE -->
+    <section class="page active" id="home" aria-labelledby="homeTitle">
+      <div class="hero">
+        <div class="hero-copy">
+          <span class="eyebrow"><span class="location-dot"></span> KISAJU · KITENGELA · NEARBY AREAS</span>
+          <h1 id="homeTitle">Your errands.<br><span>Sorted.</span></h1>
+          <p class="hero-lead">From fresh groceries to everyday pickups, QUICKR gets the little things done — quickly and reliably.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#request">Request an Errand <span aria-hidden="true">→</span></a>
+            <a class="button button-outline" href="https://wa.me/254790390624" target="_blank" rel="noopener">Chat on WhatsApp</a>
+          </div>
+          <div class="trust-points">
+            <span>✓ Convenient local service</span><span>✓ Clear service fees</span><span>✓ Easy WhatsApp requests</span>
+          </div>
+        </div>
+        <div class="hero-art" aria-label="Illustration of a delivery bag and groceries" role="img">
+          <div class="art-circle"></div>
+          <div class="art-card"><span class="art-bag">🛍️</span><span class="art-produce">🥬 🍅 🥕</span></div>
+          <span class="floating-tag tag-one">Your time matters</span>
+          <span class="floating-tag tag-two">Local errands, made easy</span>
+        </div>
+      </div>
+
+      <section class="featured-products" aria-labelledby="featuredProductsTitle">
+        <div class="featured-heading">
+          <span class="eyebrow">FRESH PICKS</span>
+          <h2 id="featuredProductsTitle">Featured Products</h2>
+          <p>Fresh essentials, sourced for you.</p>
+        </div>
+        <div class="product-grid">
+          <article class="product-card">
+            <div class="product-image-wrap">
+              <img src="tomatoes.jpg" alt="Fresh farm tomatoes" loading="lazy">
+            </div>
+            <div class="product-info">
+              <h3>Fresh Tomatoes</h3>
+              <p>Fresh tomatoes straight from the farm.</p>
+              <div class="product-buy-row">
+                <strong>KSh 40 <span>/ kg</span></strong>
+                <button class="button button-primary product-order" type="button"
+                  data-product="Fresh tomatoes"
+                  data-price="KSh 40 per kg"
+                  data-description="Fresh tomatoes straight from the farm.">Order</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product-card">
+            <div class="product-image-wrap">
+              <img src="eggs.jpg" alt="Fresh eggs arranged in a crate" loading="lazy">
+            </div>
+            <div class="product-info">
+              <h3>Fresh Eggs</h3>
+              <p>Eggs from a good dealer.</p>
+              <div class="product-buy-row">
+                <strong>KSh 600 <span>/ crate</span></strong>
+                <button class="button button-primary product-order" type="button"
+                  data-product="Eggs"
+                  data-price="KSh 600 per crate"
+                  data-description="Eggs from a good dealer.">Order</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section-block">
+        <div class="section-heading">
+          <span class="eyebrow">WHAT WE CAN DO</span>
+          <h2>Everyday help, made simple</h2>
+          <p>Choose a service, tell us what you need, and we'll confirm the details with you.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card"><span class="feature-icon">🛒</span><h3>Farm & Grocery Shopping</h3><p>Fresh produce, supermarket shopping and everyday essentials.</p></article>
+          <article class="feature-card"><span class="feature-icon">📦</span><h3>Pickup, Deliveries & Laundry</h3><p>Parcel and document pickups, gifts and laundry collection.</p></article>
+          <article class="feature-card"><span class="feature-icon">🧾</span><h3>Personal & Administrative Errands</h3><p>Help with bill payments and selected office errands.</p></article>
+        </div>
+        <div class="center-action"><a class="button button-primary" href="#request">View services & request an errand <span aria-hidden="true">→</span></a></div>
+      </section>
+
+      <section class="steps-strip">
+        <div><span class="step-number">01</span><strong>Choose your service</strong><small>Select one or more errands.</small></div>
+        <div><span class="step-number">02</span><strong>Send your request</strong><small>Share your location and details.</small></div>
+        <div><span class="step-number">03</span><strong>Request confirmation</strong><small>We'll agree on the details and charges.</small></div>
+      </section>
+    </section>
+
+    <!-- REQUEST PAGE -->
+    <section class="page" id="request" aria-labelledby="requestTitle">
+      <div class="page-heading">
+        <span class="eyebrow">LET'S GET IT DONE</span>
+        <h1 id="requestTitle">Request an Errand</h1>
+        <p>Choose one or more services. We'll handle the rest.</p>
+      </div>
+
+      <form id="requestForm" class="request-form">
+        <div class="service-grid">
+          <fieldset class="service-card">
+            <legend><span class="category-icon">🛒</span><span><strong>Farm & Grocery Shopping</strong><small>Fresh produce, groceries & more</small></span></legend>
+            <label class="service-option"><input type="checkbox" name="service" value="Farm produce sourcing" data-price="300"><span>Farm produce sourcing</span><b>KSh 300</b></label>
+            <label class="service-option"><input type="checkbox" name="service" value="Fresh vegetable shopping" data-price="200"><span>Fresh vegetable shopping</span><b>KSh 200</b></label>
+            <label class="service-option"><input type="checkbox" name="service" value="Fruit sourcing & delivery" data-price="200"><span>Fruit sourcing & delivery</span><b>KSh 200</b></label>
+            <label class="service-option"><input type="checkbox" name="service" value="Small grocery shopping (under KSh 1,500)" data-price="250"><span>Small grocery shopping <small>(under KSh 1,500)</small></span><b>KSh 250</b></label>
+            <label class="service-option"><input type="checkbox" name="service" value="Standard grocery shopping (under KSh 400)" data-price="350"><span>Standard grocery shopping <small>(under KSh 400)</small></span><b>KSh 350</b></label>
+            <label class="service-option"><input type="checkbox" name="service" value="Large grocery shopping (over KSh 4,000)" data-price="500"><span>Large grocery shopping <small>(over KSh 4,000)</small></span><b>KSh 500</b></label>
+            <label class="service-option"><input type="checkbox" name="service" value="Supermarket / gift shopping" data-price="300"><span>Supermarket / gift shopping</span><b>KSh 300</b></label>
+          </fieldset>
+
+          <fieldset class="service-card">
+            <legend><span class="category-icon">🚚</span><span><strong>Pickup, Deliveries & Laundry</strong><small>We pick up, deliver and handle laundry</small></span></legend>
+            <label class="service-option"><input type="checkbox" name="service" value="Laundry collection & drop-off" data-price="250"><span>Laundry collection & drop-off</span><b>KSh 250</b></label>
+            <label class="service-option"><input type="checkbox" name="service" value="Laundry collection & return" data-price="450"><span>Laundry collection & return</span><b>KSh 450</b></label>
+            <label class="service-option"><input type="checkbox" name="service" value="Parcel pickup & delivery" data-price="300"><span>Parcel pickup & delivery</span><b>KSh 300</b></label>
+            <label class="service-option"><input type="checkbox" name="service" value="Document pickup & delivery" data-price="200"><span>Document pickup & delivery</span><b>KSh 200</b></label>
+            <label class="service-option"><input type="checkbox" name="service" value="Gift shopping (no supervision)" data-price="300"><span>Gift shopping <small>(no supervision)</small></span><b>KSh 300</b></label>
+          </fieldset>
+
+          <fieldset class="service-card">
+            <legend><span class="category-icon">🏛️</span><span><strong>Personal & Administrative Errands</strong><small>Banking, bills & government errands</small></span></legend>
+            <label class="service-option"><input type="checkbox" name="service" value="Bank deposit & authorized banking errands" data-price="300"><span>Bank deposit & authorized banking errands</span><b>KSh 300</b></label>
+            <label class="service-option"><input type="checkbox" name="service" value="Bill payment assistance" data-price="200"><span>Bill payment assistance</span><b>KSh 200</b></label>
+            <label class="service-option"><input type="checkbox" name="service" value="Government office errands (KRA, Huduma Centre)" data-price="350"><span>Government office errands <small>(KRA, Huduma Centre)</small></span><b>KSh 350</b></label>
+          </fieldset>
+        </div>
+
+        <fieldset class="service-card custom-request-card">
+          <legend><span class="category-icon">✦</span><span><strong>Custom Requests</strong><small>Need something different? Tell us what you have in mind.</small></span></legend>
+          <label class="service-option custom-option"><input type="checkbox" id="customRequest" name="service" value="Custom request"><span>Custom request</span><b class="no-price">Price to be agreed</b></label>
+        </fieldset>
+
+        <div class="request-bottom">
+          <div class="request-summary">
+            <span class="summary-icon">☑</span>
+            <div><span class="muted-label">Selected services</span><strong id="selectedCount">0</strong><span class="muted-label total-label">Estimated service fees</span><strong class="total" id="estimatedTotal">KSh 0</strong></div>
+          </div>
+          <div class="request-fields">
+            <label for="location">Where should we serve you?</label>
+            <input id="location" name="location" type="text" placeholder="Your area, estate or landmark" required>
+            <label for="instructions">Additional instructions <span>(optional)</span></label>
+            <textarea id="instructions" name="instructions" rows="3" placeholder="Tell us what you need, quantities, pickup details or preferred time..."></textarea>
+            <p class="price-note">Service fees are estimates. Shopping costs and any additional transport charges are separate and will be confirmed with you.</p>
+            <button class="button button-whatsapp submit-button" type="submit"><span aria-hidden="true">◉</span> Send selection to WhatsApp</button>
+            <p class="form-message" id="formMessage" role="status"></p>
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <!-- HOW IT WORKS PAGE -->
+    <section class="page" id="how-it-works" aria-labelledby="howTitle">
+      <div class="page-heading">
+        <span class="eyebrow">SIMPLE FROM START TO FINISH</span>
+        <h1 id="howTitle">How QUICKR Works</h1>
+        <p>Getting help with everyday errands takes just a few simple steps.</p>
+      </div>
+      <div class="how-grid">
+        <article class="how-card"><span class="how-number">01</span><span class="how-icon">☑</span><h2>Choose what you need</h2><p>Browse our services and tick the errands you would like us to handle. You can select more than one.</p></article>
+        <article class="how-card"><span class="how-number">02</span><span class="how-icon">💬</span><h2>Send your request</h2><p>Share your location and any useful instructions. Your selected services will be sent to us on WhatsApp.</p></article>
+        <article class="how-card"><span class="how-number">03</span><span class="how-icon">🤝</span><h2>Request confirmation</h2><p>We'll contact you to confirm availability, timing, shopping costs and any extra transport charges before proceeding.</p></article>
+      </div>
+      <div class="info-banner"><strong>Good to know</strong><p>The prices shown are service fees, not the cost of goods being purchased. Any additional costs will be discussed with you before the errand begins.</p><a class="button button-primary" href="#request">Request an Errand <span aria-hidden="true">→</span></a></div>
+    </section>
+
+    <!-- CONTACT PAGE -->
+    <section class="page" id="contact" aria-labelledby="contactTitle">
+      <div class="page-heading">
+        <span class="eyebrow">WE'RE EASY TO REACH</span>
+        <h1 id="contactTitle">Contact QUICKR</h1>
+        <p>Have a question or a custom request? Get in touch.</p>
+      </div>
+      <div class="contact-card">
+        <div class="contact-intro"><span class="brand-mark contact-logo" aria-hidden="true"></span><h2>Let's get your errands sorted.</h2><p>Contact us directly. We'll be happy to discuss what you need.</p></div>
+        <div class="contact-detail"><span class="contact-icon">☎</span><div><small>Call us</small><a href="tel:+254790390624">+254790390624</a></div><a class="detail-action" href="tel:+254790390624">Call</a></div>
+        <div class="contact-detail"><span class="contact-icon">✉</span><div><small>Email us</small><a href="mailto:quickrerrands@gmail.com">quickrerrands@gmail.com</a></div><a class="detail-action" href="mailto:quickrerrands@gmail.com?subject=QUICKR%20Errand%20Enquiry">Email</a></div>
+        <a class="button button-whatsapp contact-whatsapp" href="https://wa.me/254790390624" target="_blank" rel="noopener">Chat with us on WhatsApp <span aria-hidden="true">→</span></a>
+      </div>
+      <p class="service-area-note"><span>⌖</span> Serving Kisaju, Kitengela and nearby areas.</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">Q</span><span>QUICKR</span></a>
+    <p>Your errands. Sorted.</p>
+    <div class="footer-links"><a href="#home">Home</a><a href="#request">Request an Errand</a><a href="#how-it-works">How It Works</a><a href="#contact">Contact</a></div>
+    <div class="footer-contact">
+      <a href="mailto:quickrerrands@gmail.com">quickrerrands@gmail.com</a>
+      <span aria-hidden="true">•</span>
+      <a href="tel:+254790390624">+254790390624</a>
+    </div>
+    <small>© 2026. All rights reserved.</small>
+  </footer>
+</body>
+</html>
