@@ -117,24 +117,40 @@ document.getElementById("requestForm").addEventListener("submit", (event) => {
 });
 
 
-// Featured product orders: open WhatsApp with the selected item and listed price.
+// Featured product orders: open WhatsApp with the listed price and description.
 document.querySelectorAll(".product-order").forEach((button) => {
   button.addEventListener("click", () => {
-    const product = button.dataset.product;
-    const price = button.dataset.price;
-    const description = button.dataset.description;
     const orderMessage = [
-      "Hello QUICKR! I'd like to order this featured product:",
-      "",
-      `Item: ${product}`,
-      `Price: ${price}`,
-      `Description: ${description}`,
-      "",
-      "Please confirm availability and delivery details. Thank you!"
-    ].join("\\n");
+      "Hello QUICKR!",
+      button.dataset.price,
+      button.dataset.description,
+      "Please confirm availability, timing and any additional charges. Thank you!"
+    ].join("\n");
     const whatsappUrl = `https://wa.me/254790390624?text=${encodeURIComponent(orderMessage)}`;
     window.open(whatsappUrl, "_blank", "noopener,noreferrer");
   });
 });
 
-document.getElementById("year").textContent = new Date().getFullYear();
+// Featured products carousel arrows
+const productGrid = document.getElementById("productGrid");
+function scrollProducts(direction) {
+  const card = productGrid.querySelector(".product-card");
+  const step = card.getBoundingClientRect().width + 24;
+  productGrid.scrollBy({ left: direction * step, behavior: "smooth" });
+}
+document.querySelector(".carousel-prev").addEventListener("click", () => scrollProducts(-1));
+document.querySelector(".carousel-next").addEventListener("click", () => scrollProducts(1));
+
+// Product images: if a file fails to load, try other common extensions, then show a placeholder.
+document.querySelectorAll(".product-image-wrap img").forEach((img) => {
+  const original = img.getAttribute("src");
+  const base = original.replace(/\.[^.]+$/, "");
+  const tries = [".jpg", ".jpeg", ".png", ".webp", ".JPG", ".JPEG", ".PNG"]
+    .map((ext) => base + ext).filter((src) => src !== original);
+  img.addEventListener("error", () => {
+    if (tries.length) { img.src = tries.shift(); return; }
+    img.replaceWith(Object.assign(document.createElement("span"), {
+      className: "product-placeholder", textContent: img.dataset.emoji || "🛒"
+    }));
+  });
+});

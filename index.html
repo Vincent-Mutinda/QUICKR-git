@@ -8,13 +8,13 @@
   <title>QUICKR — Your Errands. Sorted.</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Outfit:wght@800;900&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
   <script src="script.js" defer></script>
 </head>
 <body>
   <header class="site-header">
-    <a class="brand" href="#home" aria-label="QUICKR home"><span class="brand-mark">Q</span><span>QUICKR</span></a>
+    <a class="brand" href="#home" aria-label="QUICKR home"><span class="brand-mark">Q</span><span class="brand-text">QUICKR</span></a>
     <nav class="main-nav" id="mainNav" aria-label="Main navigation">
       <a href="#home" data-page-link="home">Home</a>
       <a href="#request" data-page-link="request">Request an Errand</a>
@@ -49,16 +49,32 @@
         </div>
       </div>
 
+      <section class="section-block">
+        <div class="section-heading">
+          <span class="eyebrow">WHAT WE CAN DO</span>
+          <h2>Everyday help, made simple</h2>
+          <p>Choose a service, tell us what you need, and we'll confirm the details with you.</p>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card"><span class="feature-icon">🛒</span><h3>Farm & Grocery Shopping</h3><p>Fresh produce, supermarket shopping and everyday essentials.</p></article>
+          <article class="feature-card"><span class="feature-icon">📦</span><h3>Pickup, Deliveries & Laundry</h3><p>Parcel and document pickups, gifts and laundry collection.</p></article>
+          <article class="feature-card"><span class="feature-icon">🧾</span><h3>Personal & Administrative Errands</h3><p>Help with bill payments and selected office errands.</p></article>
+        </div>
+        <div class="center-action"><a class="button button-primary" href="#request">View services & request an errand <span aria-hidden="true">→</span></a></div>
+      </section>
+
       <section class="featured-products" aria-labelledby="featuredProductsTitle">
         <div class="featured-heading">
           <span class="eyebrow">FRESH PICKS</span>
           <h2 id="featuredProductsTitle">Featured Products</h2>
           <p>Fresh essentials, sourced for you.</p>
         </div>
-        <div class="product-grid">
+        <div class="product-carousel">
+          <button class="carousel-btn carousel-prev" type="button" aria-label="Previous product">‹</button>
+          <div class="product-grid" id="productGrid" tabindex="0" aria-label="Featured products, scroll sideways">
           <article class="product-card">
             <div class="product-image-wrap">
-              <img src="tomatoes.jpg" alt="Fresh farm tomatoes" loading="lazy">
+              <img src="tomatoes.jpg" data-emoji="🍅" alt="Fresh farm tomatoes">
             </div>
             <div class="product-info">
               <h3>Fresh Tomatoes</h3>
@@ -75,7 +91,7 @@
 
           <article class="product-card">
             <div class="product-image-wrap">
-              <img src="eggs.jpg" alt="Fresh eggs arranged in a crate" loading="lazy">
+              <img src="eggs.jpg" data-emoji="🥚" alt="Fresh eggs arranged in a crate">
             </div>
             <div class="product-info">
               <h3>Fresh Eggs</h3>
@@ -89,21 +105,9 @@
               </div>
             </div>
           </article>
+          </div>
+          <button class="carousel-btn carousel-next" type="button" aria-label="Next product">›</button>
         </div>
-      </section>
-
-      <section class="section-block">
-        <div class="section-heading">
-          <span class="eyebrow">WHAT WE CAN DO</span>
-          <h2>Everyday help, made simple</h2>
-          <p>Choose a service, tell us what you need, and we'll confirm the details with you.</p>
-        </div>
-        <div class="feature-grid">
-          <article class="feature-card"><span class="feature-icon">🛒</span><h3>Farm & Grocery Shopping</h3><p>Fresh produce, supermarket shopping and everyday essentials.</p></article>
-          <article class="feature-card"><span class="feature-icon">📦</span><h3>Pickup, Deliveries & Laundry</h3><p>Parcel and document pickups, gifts and laundry collection.</p></article>
-          <article class="feature-card"><span class="feature-icon">🧾</span><h3>Personal & Administrative Errands</h3><p>Help with bill payments and selected office errands.</p></article>
-        </div>
-        <div class="center-action"><a class="button button-primary" href="#request">View services & request an errand <span aria-hidden="true">→</span></a></div>
       </section>
 
       <section class="steps-strip">
@@ -207,7 +211,7 @@
   </main>
 
   <footer class="site-footer">
-    <a class="brand footer-brand" href="#home"><span class="brand-mark">Q</span><span>QUICKR</span></a>
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">Q</span><span class="brand-text">QUICKR</span></a>
     <p>Your errands. Sorted.</p>
     <div class="footer-links"><a href="#home">Home</a><a href="#request">Request an Errand</a><a href="#how-it-works">How It Works</a><a href="#contact">Contact</a></div>
     <div class="footer-contact">
