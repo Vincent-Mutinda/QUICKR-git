@@ -121,9 +121,10 @@ document.getElementById("requestForm").addEventListener("submit", (event) => {
 document.querySelectorAll(".product-order").forEach((button) => {
   button.addEventListener("click", () => {
     const orderMessage = [
-      "Hello QUICKR!",
-      button.dataset.price,
-      button.dataset.description,
+      "Hello QUICKR! I'd like to request the following errand(s):",
+      "",
+      `• ${button.dataset.product} — ${button.dataset.price}`,
+      "",
       "Please confirm availability, timing and any additional charges. Thank you!"
     ].join("\n");
     const whatsappUrl = `https://wa.me/254790390624?text=${encodeURIComponent(orderMessage)}`;
